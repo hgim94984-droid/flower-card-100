@@ -510,7 +510,7 @@
 
     const chosen = pickWithNewFirst(state.count);
     // 100회: 한 장을 황금꽃 '천상궁궐'로 바꿔 무작위 자리에 둔다
-    chosen[Math.floor(Math.random() * chosen.length)] = { src: 'gold.jpg', name: '천상궁궐', gold: true };
+    chosen[Math.floor(Math.random() * chosen.length)] = { src: 'gold.png', name: '천상궁궐', gold: true };
     if (state.faceUpStart) {
       await preload(chosen.map(function (c) { return c.src; }), 2500);
     }
